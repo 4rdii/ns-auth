@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+example/node_modules/
+
+# Build output
+dist/
+example/dist-client/
+example/dist-server/
+
+# SQLite database (created at runtime, path depends on where server is run from)
+*.db
+example/ns-auth-example.db
+
+# Environment variables — never commit real credentials
+example/.env
+.env
+
+# Editor / OS
+.DS_Store
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*
