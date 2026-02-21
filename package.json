@@ -4,6 +4,12 @@
   "description": "Discord-based authentication for Network School applications",
   "license": "MIT",
   "keywords": ["network-school", "discord", "oauth", "authentication", "jwt"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/4rdii/ns-auth.git"
+  },
+  "homepage": "https://github.com/4rdii/ns-auth#readme",
+  "bugs": "https://github.com/4rdii/ns-auth/issues",
   "main": "./dist/server/index.js",
   "module": "./dist/server/index.mjs",
   "types": "./dist/server/index.d.ts",
